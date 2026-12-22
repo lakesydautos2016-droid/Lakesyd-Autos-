@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101820">
+  <meta name="description" content="Share your experience with Lakesyd Autos. Your feedback helps us serve you better.">
+  <title>Customer Feedback | Lakesyd Autos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .feedback-hero{background:linear-gradient(115deg,rgba(8,15,21,.96),rgba(8,15,21,.76)),url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1800&q=85') center/cover;color:#fff;padding:76px 0 88px}
+    .feedback-hero h1{font:800 clamp(40px,6vw,64px)/1.08 Manrope;letter-spacing:-.05em;margin:18px 0}
+    .feedback-hero h1 em{font-style:normal;color:#e4b96c}
+    .feedback-hero p{max-width:590px;color:#d1d7db;line-height:1.8;font-size:15px}
+    .feedback-main{background:#f5f3ef;padding:65px 0 85px}
+    .feedback-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+    .feedback-note{padding:24px 0}
+    .feedback-note h2{font:800 32px/1.2 Manrope;letter-spacing:-.04em;margin:14px 0}
+    .feedback-note h2 em{font-style:normal;color:#a67c3c}
+    .feedback-note p{font-size:13px;line-height:1.9;color:#68747b}
+    .feedback-points{display:grid;gap:13px;margin-top:27px;font-size:12px;font-weight:700;color:#34424b}
+    .feedback-points span:before{content:'✓';color:#a67c3c;margin-right:10px}
+    .feedback-card{background:#fff;padding:34px;box-shadow:0 15px 50px #14212b12}
+    .feedback-card h2{font:800 23px Manrope;margin:0 0 8px}
+    .feedback-card>p{font-size:12px;color:#78828a;line-height:1.7;margin:0 0 24px}
+    .feedback-card label{display:block;font-size:11px;font-weight:800;color:#43505a;margin:0 0 16px}
+    .feedback-card input,.feedback-card select,.feedback-card textarea{display:block;width:100%;margin-top:8px;padding:13px;border:1px solid #e0e4e6;background:#fff;font:13px 'DM Sans';color:#27343d;outline:none}
+    .feedback-card input:focus,.feedback-card select:focus,.feedback-card textarea:focus{border-color:#c39a55}
+    .rating-label{font-size:11px;font-weight:800;color:#43505a;margin-bottom:9px}
+    .stars{display:flex;gap:7px;margin:8px 0 22px}
+    .star{border:1px solid #e5e0d7;background:#faf9f6;color:#b8b0a2;width:43px;height:43px;font-size:25px;cursor:pointer;border-radius:2px}
+    .star.active{color:#bd8c3d;background:#fff8e9;border-color:#d9b56f}
+    .rating-help{font-size:10px;color:#858e94;margin:-13px 0 18px}
+    .feedback-privacy{display:block;font-size:10px;color:#879097;line-height:1.7;margin-top:12px}
+    .feedback-success{display:none;margin-top:16px;padding:13px;background:#f3f7f2;border-left:3px solid #72936c;color:#3c5b3a;font-size:12px;line-height:1.6}
+    @media(max-width:760px){.feedback-layout{grid-template-columns:1fr;gap:20px}.feedback-hero{padding:58px 0 65px}.feedback-card{padding:24px}.feedback-main{padding:42px 0 60px}}
+  </style>
+</head>
+<body>
+  <div class="topline"><div class="wrap topline-inner"><span>Quality cars. Straightforward deals.</span><span>Call / WhatsApp: <a href="tel:+2348106051718">0810 605 1718</a></span></div></div>
+  <header class="header"><div class="wrap nav">
+    <a class="brand" href="index.html"><span class="brand-mark">LA</span><span>LAKESYD <b>AUTOS</b><small>DRIVE WITH CONFIDENCE</small></span></a>
+    <a class="nav-cta" href="index.html">Back to website</a>
+  </div></header>
+  <main>
+    <section class="feedback-hero"><div class="wrap">
+      <div class="eyebrow"><span></span> YOUR VOICE MATTERS</div>
+      <h1>How was your<br><em>Lakesyd experience?</em></h1>
+      <p>Thank you for choosing Lakesyd Autos. We value your trust and would love to hear about your experience. Your honest feedback helps us keep improving.</p>
+    </div></section>
+    <section class="feedback-main"><div class="wrap feedback-layout">
+      <div class="feedback-note">
+        <div class="eyebrow dark-eye">CUSTOMER CARE</div>
+        <h2>Every experience<br>helps us <em>grow.</em></h2>
+        <p>Whether you bought a vehicle, requested help sourcing a car, made a swap enquiry or simply spoke with our team, we welcome your comments.</p>
+        <div class="feedback-points"><span>Tell us what went well</span><span>Let us know where we can improve</span><span>Share your honest experience</span></div>
+      </div>
+      <form class="feedback-card" id="feedbackForm">
+        <h2>Share your feedback</h2>
+        <p>Complete the short form below. When you submit, WhatsApp will open with your feedback prepared for Lakesyd Autos.</p>
+        <label for="customerName">Your name<input id="customerName" name="name" autocomplete="name" required placeholder="Enter your name"></label>
+        <label for="serviceType">What was your experience about?
+          <select id="serviceType" name="service" required><option value="">Select a service</option><option>Buying a car</option><option>Car sourcing</option><option>Car swap</option><option>Selling a car</option><option>Customer service / enquiry</option><option>Other</option></select>
+        </label>
+        <div class="rating-label">How would you rate your experience?</div>
+        <div class="stars" role="group" aria-label="Choose a rating from one to five stars">
+          <button class="star" type="button" data-rating="1" aria-label="1 star">★</button><button class="star" type="button" data-rating="2" aria-label="2 stars">★</button><button class="star" type="button" data-rating="3" aria-label="3 stars">★</button><button class="star" type="button" data-rating="4" aria-label="4 stars">★</button><button class="star" type="button" data-rating="5" aria-label="5 stars">★</button>
+        </div>
+        <div class="rating-help" id="ratingHelp">Please select a star rating.</div>
+        <label for="feedbackText">Your feedback<textarea id="feedbackText" name="feedback" rows="5" required placeholder="Tell us about your experience with Lakesyd Autos..."></textarea></label>
+        <button class="btn btn-gold full" type="submit">Submit feedback on WhatsApp →</button>
+        <small class="feedback-privacy">Your feedback is shared only when you press Send in WhatsApp. Please do not include bank details, passwords or other sensitive information.</small>
+        <div class="feedback-success" id="feedbackSuccess" role="status">Your feedback is ready in WhatsApp. Please review it and press Send to share it with Lakesyd Autos.</div>
+      </form>
+    </div></section>
+  </main>
+  <footer><div class="wrap footer-top"><a class="brand footer-brand" href="index.html"><span class="brand-mark">LA</span><span>LAKESYD <b>AUTOS</b><small>DRIVE WITH CONFIDENCE</small></span></a><p>Thank you for helping us serve you better.</p><a href="index.html" class="back-top">MAIN WEBSITE ↗</a></div><div class="wrap footer-bottom"><span>© <span id="year"></span> Lakesyd Autos. All rights reserved.</span><span>Car sales · Sourcing · Car swap</span></div></footer>
+  <script>
+    let selectedRating=0;
+    const stars=[...document.querySelectorAll('.star')];
+    const help=document.getElementById('ratingHelp');
+    stars.forEach(star=>star.addEventListener('click',()=>{selectedRating=Number(star.dataset.rating);stars.forEach(item=>{const active=Number(item.dataset.rating)<=selectedRating;item.classList.toggle('active',active);item.setAttribute('aria-pressed',String(active&&Number(item.dataset.rating)===selectedRating));});help.textContent=selectedRating+' out of 5 stars selected.';}));
+    document.getElementById('feedbackForm').addEventListener('submit',event=>{
+      event.preventDefault();
+      const name=document.getElementById('customerName').value.trim();
+      const service=document.getElementById('serviceType').value;
+      const feedback=document.getElementById('feedbackText').value.trim();
+      if(!selectedRating){help.textContent='Please select a star rating before submitting.';return;}
+      const message='Hello Lakesyd Autos, I would like to share my feedback.\n\nName: '+name+'\nService: '+service+'\nRating: '+selectedRating+'/5 stars\nFeedback: '+feedback;
+      document.getElementById('feedbackSuccess').style.display='block';
+      window.location.href='https://wa.me/2348106051718?text='+encodeURIComponent(message);
+    });
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
